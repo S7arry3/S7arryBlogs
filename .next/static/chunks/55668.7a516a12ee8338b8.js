@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[55668],{55668:function(e,r,s){s.r(r);var n=s(2853),t=s(88147),a=s(32546);r.default=()=>((0,t.useEffect)(()=>{(0,a.loadExternalResource)("/js/starrySky.js","js").then(e=>{window.renderStarrySky&&window.renderStarrySky()})},[]),(0,n.jsx)(n.Fragment,{}))}}]);

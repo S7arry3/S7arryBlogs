@@ -1,0 +1,1 @@
+"use strict";exports.id=65569,exports.ids=[65569],exports.modules={65569:(e,r,s)=>{s.r(r),s.d(r,{default:()=>t});var d=s(20997);function t({value:e}){return process.env.NEXT_PUBLIC_QR_CODE_CDN,d.jsx("div",{id:"qrcode"})}s(64787),s(16689)}};

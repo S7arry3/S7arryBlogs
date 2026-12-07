@@ -1,0 +1,1 @@
+"use strict";exports.id=13698,exports.ids=[13698],exports.modules={13698:(e,r,a)=>{a.r(r),a.d(r,{default:()=>o});var s=a(20997),t=a(16689),d=a(64787);let o=()=>((0,t.useEffect)(()=>((0,d.loadExternalResource)("/js/sakura.js","js").then(e=>{window.createSakura&&window.createSakura({})}),()=>window.destroySakura&&window.destroySakura()),[]),s.jsx(s.Fragment,{}))}};

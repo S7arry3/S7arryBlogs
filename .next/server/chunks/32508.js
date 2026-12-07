@@ -1,0 +1,1 @@
+"use strict";exports.id=32508,exports.ids=[32508],exports.modules={32508:(e,o,s)=>{s.r(o),s.d(o,{default:()=>i});var t=s(20997),r=s(16689),d=s(64787);let i=()=>((0,r.useEffect)(()=>((0,d.loadExternalResource)("/js/ribbon.js","js").then(e=>{window.createRibbon&&window.createRibbon()}),()=>window.destroyRibbon&&window.destroyRibbon()),[]),t.jsx(t.Fragment,{}))}};

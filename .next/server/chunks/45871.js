@@ -1,0 +1,1 @@
+"use strict";exports.id=45871,exports.ids=[45871],exports.modules={29603:(r,d,e)=>{e.r(d),e.d(d,{Style:()=>t});var o=e(20997),s=e(99816),a=e.n(s);let t=()=>o.jsx(a(),{id:"763a7ba965151bca",children:".dark body{background-color:black}"})}};

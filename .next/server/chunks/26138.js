@@ -1,0 +1,1 @@
+"use strict";exports.id=26138,exports.ids=[26138],exports.modules={26138:(s,e,r)=>{r.r(e),r.d(e,{default:()=>a});var d=r(20997);let a=({children:s,headerSlot:e,className:r})=>(0,d.jsxs)("div",{className:r,children:[d.jsx(d.Fragment,{children:e}),d.jsx("section",{className:"shadow px-2 py-4 bg-white dark:bg-gray-800 hover:shadow-xl duration-200",children:s})]})}};

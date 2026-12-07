@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[45473],{45473:function(e,t,s){s.r(t);var l=s(2853),a=s(82805);t.default=()=>{let{locale:e}=(0,a.Og)();return(0,l.jsx)("div",{title:e.POST.TOP,className:"cursor-pointer p-2 text-center",onClick:()=>window.scrollTo({top:0,behavior:"smooth"}),children:(0,l.jsx)("i",{className:"fas fa-angle-up text-2xl"})})}}}]);

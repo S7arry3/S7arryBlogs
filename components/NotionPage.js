@@ -5,7 +5,7 @@ import { isBrowser, loadExternalResource } from '@/lib/utils'
 import mediumZoom from '@fisch0920/medium-zoom'
 import 'katex/dist/katex.min.css'
 import dynamic from 'next/dynamic'
-import { useEffect, useRef } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import { NotionRenderer } from 'react-notion-x'
 
 /**
@@ -15,6 +15,33 @@ import { NotionRenderer } from 'react-notion-x'
  * @returns
  */
 const NotionPage = ({ post, className }) => {
+  const articleBookmarks = post?.articleBookmarks
+  const Link = useMemo(() => {
+    if (!articleBookmarks) return NotionLink
+
+    return function ArticleLink({ href, className, children, ...props }) {
+      const bookmark = className?.split(/\s+/).includes('notion-bookmark') &&
+        Object.hasOwn(articleBookmarks, href) && articleBookmarks[href]
+      if (!bookmark) {
+        return <NotionLink {...props} href={href} className={className}>{children}</NotionLink>
+      }
+
+      return (
+        <NotionLink {...props} href={href} className={`${className} notion-article-bookmark`}>
+          {bookmark.cover && (
+            <img
+              className='notion-article-bookmark-cover'
+              src={bookmark.cover}
+              alt=''
+              loading='lazy'
+              onError={event => { event.currentTarget.hidden = true }}
+            />
+          )}
+          <span className='notion-article-bookmark-title'>{bookmark.title}</span>
+        </NotionLink>
+      )
+    }
+  }, [articleBookmarks])
   // 是否关闭数据库和画册的点击跳转
   const POST_DISABLE_GALLERY_CLICK = siteConfig('POST_DISABLE_GALLERY_CLICK')
   const POST_DISABLE_DATABASE_CLICK = siteConfig('POST_DISABLE_DATABASE_CLICK')
@@ -121,7 +148,7 @@ const NotionPage = ({ post, className }) => {
           Code,
           Collection,
           Equation,
-          Link: NotionLink,
+          Link,
           Modal,
           Pdf,
           Tweet

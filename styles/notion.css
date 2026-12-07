@@ -887,6 +887,63 @@ code[class*='language-'] {
   position: absolute;
 }
 
+#notion-article .notion-bookmark.notion-article-bookmark {
+  --article-bookmark-bg: #f4f7fa;
+  position: relative;
+  isolation: isolate;
+  align-items: center;
+  min-height: 76px;
+  padding: 14px 58px 14px 18px;
+  border: 1px solid rgba(100, 116, 139, 0.24);
+  border-radius: 10px;
+  background: var(--article-bookmark-bg);
+}
+
+.dark #notion-article .notion-bookmark.notion-article-bookmark {
+  --article-bookmark-bg: #1c2026;
+  border-color: rgba(148, 163, 184, 0.28);
+}
+
+#notion-article .notion-bookmark.notion-article-bookmark:hover,
+#notion-article .notion-bookmark.notion-article-bookmark:focus-visible {
+  border-color: var(--endspace-accent-cyan, #0891b2);
+}
+
+#notion-article .notion-article-bookmark::after {
+  content: '\2197';
+  position: absolute;
+  inset-inline-end: 14px;
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--article-bookmark-bg);
+  font-size: 15px;
+}
+
+#notion-article .notion-article-bookmark-cover {
+  position: absolute;
+  z-index: -1;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: 56%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  opacity: 0.74;
+  mask-image: linear-gradient(to right, transparent 0%, #000 76%);
+}
+
+#notion-article .notion-article-bookmark-title {
+  min-width: 0;
+  max-width: 82%;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
 .notion-column .notion-bookmark-image {
   display: none;
 }

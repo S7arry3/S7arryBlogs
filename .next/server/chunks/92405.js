@@ -1,0 +1,1 @@
+"use strict";exports.id=92405,exports.ids=[92405],exports.modules={92405:(e,t,s)=>{s.r(t),s.d(t,{default:()=>o}),s(64787);var u=s(97211),r=s(16689);function o(){(0,u.useRouter)();let[e,t]=(0,r.useState)(null)}}};

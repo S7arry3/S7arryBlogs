@@ -1,0 +1,1 @@
+"use strict";exports.id=23069,exports.ids=[23069],exports.modules={23069:(r,t,e)=>{e.r(t),e.d(t,{default:()=>d});var s=e(20997),A=e(28463);function d(){return(0,A.JA)("ANALYTICS_51LA_ID"),(0,A.JA)("ANALYTICS_51LA_CK"),s.jsx(s.Fragment,{})}e(16689)}};

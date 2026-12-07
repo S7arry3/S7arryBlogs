@@ -1,4 +1,4 @@
-"use strict";(()=>{var e={};e.id=30660,e.ids=[30660],e.modules={65949:(e,r,t)=>{t.r(r),t.d(r,{default:()=>c});var s=t(20997),a=t(43551),d=t.n(a),n=t(56859),o=t.n(n);let i=`
+"use strict";(()=>{var e={};e.id=30660,e.ids=[30660],e.modules={8635:(e,r,t)=>{t.r(r),t.d(r,{default:()=>c});var s=t(20997),a=t(56552),d=t.n(a),n=t(25477),o=t.n(n);let i=`
 (function() {
   const darkMode = localStorage.getItem('darkMode')
 
@@ -26,4 +26,4 @@
   // 立即设置 html 元素的类
   document.documentElement.classList.add(shouldBeDark ? 'dark' : 'light')
 })()
-`;class l extends o(){static async getInitialProps(e){return{...await o().getInitialProps(e)}}render(){return(0,s.jsxs)(n.Html,{lang:d().LANG,children:[(0,s.jsxs)(n.Head,{children:[d().FONT_AWESOME&&(0,s.jsxs)(s.Fragment,{children:[s.jsx("link",{rel:"preload",href:d().FONT_AWESOME,as:"style",crossOrigin:"anonymous"}),s.jsx("link",{rel:"stylesheet",href:d().FONT_AWESOME,crossOrigin:"anonymous",referrerPolicy:"no-referrer"})]}),s.jsx("script",{dangerouslySetInnerHTML:{__html:i}})]}),(0,s.jsxs)("body",{children:[s.jsx(n.Main,{}),s.jsx(n.NextScript,{})]})]})}}let c=l},62785:e=>{e.exports=require("next/dist/compiled/next-server/pages.runtime.prod.js")},16689:e=>{e.exports=require("react")},20997:e=>{e.exports=require("react/jsx-runtime")},55315:e=>{e.exports=require("path")}};var r=require("../webpack-runtime.js");r.C(e);var t=e=>r(r.s=e),s=r.X(0,[54567,56859,43551],()=>t(65949));module.exports=s})();
+`;class l extends o(){static async getInitialProps(e){return{...await o().getInitialProps(e)}}render(){return(0,s.jsxs)(n.Html,{lang:d().LANG,children:[(0,s.jsxs)(n.Head,{children:[d().FONT_AWESOME&&(0,s.jsxs)(s.Fragment,{children:[s.jsx("link",{rel:"preload",href:d().FONT_AWESOME,as:"style",crossOrigin:"anonymous"}),s.jsx("link",{rel:"stylesheet",href:d().FONT_AWESOME,crossOrigin:"anonymous",referrerPolicy:"no-referrer"})]}),s.jsx("script",{dangerouslySetInnerHTML:{__html:i}})]}),(0,s.jsxs)("body",{children:[s.jsx(n.Main,{}),s.jsx(n.NextScript,{})]})]})}}let c=l},62785:e=>{e.exports=require("next/dist/compiled/next-server/pages.runtime.prod.js")},16689:e=>{e.exports=require("react")},20997:e=>{e.exports=require("react/jsx-runtime")},55315:e=>{e.exports=require("path")}};var r=require("../webpack-runtime.js");r.C(e);var t=e=>r(r.s=e),s=r.X(0,[1061,25477,56552],()=>t(8635));module.exports=s})();
