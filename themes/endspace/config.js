@@ -75,6 +75,8 @@ const CONFIG = {
   // ============================================
   ENDSPACE_ARTICLE_LAYOUT_VERTICAL: false, // 文章页是否使用垂直布局
   ENDSPACE_ARTICLE_ADJACENT: true, // 是否显示上一篇/下一篇文章导航
+  ENDSPACE_ARTICLE_SERIES: true, // 是否按 slug 编号前缀自动聚合系列章节导航（如 cpp00/cpp01、cloud01/cloud02、ue5-01/ue5-02）
+  ENDSPACE_SERIES_TITLES: {}, // 可选：自定义系列前缀显示名称，如 { cloud: 'Unity 体积云渲染' }
 
   // ============================================
   // 浮动控件 (Floating controls)

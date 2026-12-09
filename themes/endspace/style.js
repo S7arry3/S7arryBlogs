@@ -45,34 +45,34 @@ export const Style = () => {
           0 0 0 1px var(--endspace-accent-yellow);
       }
 
-      /* Dark Mode Variables */
+      /* Dark Mode Variables - Neutral Matte Carbon / Titanium Midpoint */
       .dark {
-        --endspace-bg-base: #09090b;
-        --endspace-bg-primary: #18181b;
-        --endspace-bg-secondary: #27272a;
-        --endspace-bg-tertiary: #3f3f46;
+        --endspace-bg-base: #141518;
+        --endspace-bg-primary: #1b1d21;
+        --endspace-bg-secondary: #22242a;
+        --endspace-bg-tertiary: #2c2f37;
         
-        --endspace-text-primary: #fafafa;
-        --endspace-text-secondary: #a1a1aa;
-        --endspace-text-muted: #71717a;
+        --endspace-text-primary: #e8eaee;
+        --endspace-text-secondary: #a6acb8;
+        --endspace-text-muted: #787e8c;
         
         --endspace-accent-yellow: #FBFB45;
         --endspace-accent-yellow-dim: rgba(251, 251, 69, 0.15);
         --endspace-accent-cyan: #FBFB45; /* Dark Mode: Yellow 600 */
-        --endspace-accent-cyan-dim: rgba(251, 251, 69, 0.1);
+        --endspace-accent-cyan-dim: rgba(251, 251, 69, 0.11);
         
-        --endspace-border-base: #27272a;
+        --endspace-border-base: #2c2f37;
         --endspace-border-active: #FBFB45;
-        --endspace-grid-color: rgba(255,255,255,0.02);
+        --endspace-grid-color: rgba(255,255,255,0.028);
         
         --endspace-shadow-base: 
-          0 1px 2px rgba(0, 0, 0, 0.2),
-          0 2px 4px rgba(0, 0, 0, 0.15),
-          0 4px 8px rgba(0, 0, 0, 0.1);
+          0 1px 2px rgba(0, 0, 0, 0.22),
+          0 2px 4px rgba(0, 0, 0, 0.16),
+          0 4px 8px rgba(0, 0, 0, 0.12);
         --endspace-shadow-hover: 
-          0 4px 8px rgba(0, 0, 0, 0.3),
-          0 8px 16px rgba(0, 0, 0, 0.25),
-          0 16px 32px rgba(0, 0, 0, 0.2),
+          0 4px 8px rgba(0, 0, 0, 0.28),
+          0 8px 16px rgba(0, 0, 0, 0.22),
+          0 16px 32px rgba(0, 0, 0, 0.18),
           0 0 0 1px var(--endspace-accent-yellow);
       }
 
@@ -954,14 +954,14 @@ export const Style = () => {
       }
 
       .dark #theme-endspace #notion-article .notion-inline-code {
-        color: #f3f056;
-        background: #222228;
-        border: 1px solid #383842;
-        border-bottom: 2px solid rgba(251, 251, 69, 0.55);
+        color: #f3ec78;
+        background: #25282f;
+        border: 1px solid #383c46;
+        border-bottom: 2px solid rgba(251, 251, 69, 0.58);
       }
 
       /* ============================================
-         Code Blocks - Endfield Hazard Frame (Scheme C: Light Blueprint / Dark Console)
+         Code Blocks - Endfield Hazard Frame (Scheme C: Light Blueprint / Dark Carbon Console)
          ============================================ */
       #theme-endspace #notion-article pre.notion-code:not(.language-mermaid) {
         background: #f6f7f9 !important;
@@ -972,9 +972,9 @@ export const Style = () => {
       }
 
       .dark #theme-endspace #notion-article pre.notion-code:not(.language-mermaid) {
-        background: #101014 !important;
-        color: #e4e4e7 !important;
-        border-color: #2e2e38;
+        background: #15171b !important;
+        color: #e8eaee !important;
+        border-color: #2f333c;
       }
 
       #theme-endspace #notion-article .es-code-frame {
@@ -992,11 +992,11 @@ export const Style = () => {
       }
 
       .dark #theme-endspace #notion-article .es-code-frame {
-        background: #101014;
-        border-color: #2e2e38;
+        background: #15171b;
+        border-color: #2f333c;
         border-top-color: #FBFB45;
         box-shadow:
-          0 10px 28px rgba(0, 0, 0, 0.48),
+          0 8px 24px rgba(0, 0, 0, 0.36),
           4px 4px 0 rgba(251, 251, 69, 0.08);
       }
 
@@ -1067,13 +1067,13 @@ export const Style = () => {
         background:
           repeating-linear-gradient(
             -45deg,
-            rgba(255, 255, 255, 0.024),
-            rgba(255, 255, 255, 0.024) 6px,
+            rgba(255, 255, 255, 0.026),
+            rgba(255, 255, 255, 0.026) 6px,
             transparent 6px,
             transparent 12px
           ),
-          #1b1b22;
-        border-bottom-color: #2b2b35;
+          #212329;
+        border-bottom-color: #2f333c;
       }
 
       #theme-endspace #notion-article .es-code-frame.is-collapsed .es-code-header {
@@ -1159,9 +1159,9 @@ export const Style = () => {
 
       html.dark #theme-endspace #notion-article .es-code-btn,
       .dark #theme-endspace #notion-article .es-code-btn {
-        background-color: #27272f !important;
-        border-color: #3f3f4a !important;
-        color: #e4e4e7 !important;
+        background-color: #2c2f37 !important;
+        border-color: #3e424d !important;
+        color: #e8eaee !important;
       }
 
       html.dark #theme-endspace #notion-article .es-code-btn:hover,
@@ -1326,7 +1326,7 @@ export const Style = () => {
       }
 
       .dark #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers .line-numbers-rows > span::before {
-        color: #52525b;
+        color: #636875;
       }
 
       #theme-endspace #notion-article .es-code-frame + .notion-asset-caption {
@@ -1566,11 +1566,11 @@ export const Style = () => {
 
       html.dark #theme-endspace #notion-article .es-compare-frame,
       .dark #theme-endspace #notion-article .es-compare-frame {
-        background: #101014;
-        border-color: #2e2e38;
+        background: #15171b;
+        border-color: #2f333c;
         border-top-color: #FBFB45;
         box-shadow:
-          0 10px 28px rgba(0, 0, 0, 0.48),
+          0 8px 24px rgba(0, 0, 0, 0.36),
           4px 4px 0 rgba(251, 251, 69, 0.08);
       }
 
@@ -1646,13 +1646,13 @@ export const Style = () => {
         background:
           repeating-linear-gradient(
             -45deg,
-            rgba(255, 255, 255, 0.024),
-            rgba(255, 255, 255, 0.024) 6px,
+            rgba(255, 255, 255, 0.026),
+            rgba(255, 255, 255, 0.026) 6px,
             transparent 6px,
             transparent 12px
           ),
-          #1b1b22;
-        border-bottom-color: #2b2b35;
+          #212329;
+        border-bottom-color: #2f333c;
       }
 
       #theme-endspace #notion-article .es-compare-header-left {
@@ -1759,9 +1759,9 @@ export const Style = () => {
 
       html.dark #theme-endspace #notion-article .es-compare-btn,
       .dark #theme-endspace #notion-article .es-compare-btn {
-        background-color: #27272f !important;
-        border-color: #3f3f4a !important;
-        color: #e4e4e7 !important;
+        background-color: #2c2f37 !important;
+        border-color: #3e424d !important;
+        color: #e8eaee !important;
       }
 
       html.dark #theme-endspace #notion-article .es-compare-btn:not(:disabled):hover,
@@ -1942,6 +1942,969 @@ export const Style = () => {
         #theme-endspace #notion-article .es-compare-handle {
           width: 32px;
           height: 32px;
+        }
+      }
+
+      /* ============================================
+         Endspace Dark Mode Carbon Surfaces (Canvas & Cards)
+         ============================================ */
+      html.dark body {
+        background-color: #141518;
+      }
+
+      html.dark #theme-endspace,
+      .dark #theme-endspace {
+        background-color: #141518;
+        color: #e8eaee;
+      }
+
+      html.dark #theme-endspace #article-wrapper,
+      .dark #theme-endspace #article-wrapper,
+      html.dark #theme-endspace .endspace-frame,
+      .dark #theme-endspace .endspace-frame {
+        background-color: #1b1d21;
+        border: 1px solid #2c2f37;
+      }
+
+      /* ============================================
+         Endspace Slug-Prefix Series Navigation Panel
+         ============================================ */
+      #theme-endspace .es-series-frame {
+        position: relative;
+        margin: 0 0 24px 0;
+        border: 1px solid #d8dce3;
+        border-top: 2px solid #18181b;
+        background: #ffffff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+      }
+
+      html.dark #theme-endspace .es-series-frame,
+      .dark #theme-endspace .es-series-frame {
+        border-color: #2f333c;
+        border-top-color: #FBFB45;
+        background: #1b1d21;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+      }
+
+      #theme-endspace .es-series-header {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        min-height: 38px;
+        padding: 0 10px 0 0;
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(24, 24, 27, 0.03),
+            rgba(24, 24, 27, 0.03) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #eceef2;
+        user-select: none;
+      }
+
+      html.dark #theme-endspace .es-series-header,
+      .dark #theme-endspace .es-series-header {
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(255, 255, 255, 0.028),
+            rgba(255, 255, 255, 0.028) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #22242a;
+      }
+
+      #theme-endspace .es-series-trigger {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex: 1;
+        min-width: 0;
+        min-height: 38px !important;
+        padding: 0;
+        margin: 0;
+        border: 0;
+        background: transparent !important;
+        text-align: left;
+        cursor: pointer;
+      }
+
+      #theme-endspace .es-series-badge {
+        display: inline-flex;
+        align-items: center;
+        flex-shrink: 0;
+        height: 38px;
+        padding: 0 20px 0 14px;
+        background: #FBFB45;
+        color: #09090b;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        line-height: 1;
+        clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+      }
+
+      #theme-endspace .es-series-title {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: #18181b;
+      }
+
+      html.dark #theme-endspace .es-series-title,
+      .dark #theme-endspace .es-series-title {
+        color: #f4f4f5;
+      }
+
+      #theme-endspace .es-series-meta {
+        flex-shrink: 0;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: #71717a;
+      }
+
+      html.dark #theme-endspace .es-series-meta,
+      .dark #theme-endspace .es-series-meta {
+        color: #a1a1aa;
+      }
+
+      #theme-endspace .es-series-actions {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      #theme-endspace .es-series-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 24px;
+        min-height: 24px !important;
+        padding: 0 10px;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        line-height: 1;
+        border-radius: 1px;
+        background-color: #ffffff;
+        border: 1px solid #d4d4d8;
+        color: #3f3f46;
+        cursor: pointer;
+      }
+
+      #theme-endspace .es-series-btn:hover {
+        background-color: #18181b;
+        border-color: #18181b;
+        color: #FBFB45;
+      }
+
+      html.dark #theme-endspace .es-series-btn,
+      .dark #theme-endspace .es-series-btn {
+        background-color: #2c2f37 !important;
+        border-color: #3e424d !important;
+        color: #e8eaee !important;
+      }
+
+      html.dark #theme-endspace .es-series-btn:hover,
+      .dark #theme-endspace .es-series-btn:hover {
+        background-color: #FBFB45 !important;
+        border-color: #FBFB45 !important;
+        color: #09090b !important;
+      }
+
+      #theme-endspace .es-series-progress {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        background: rgba(24, 24, 27, 0.08);
+        pointer-events: none;
+      }
+
+      html.dark #theme-endspace .es-series-progress,
+      .dark #theme-endspace .es-series-progress {
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      #theme-endspace .es-series-progress-fill {
+        height: 100%;
+        background: #18181b;
+      }
+
+      html.dark #theme-endspace .es-series-progress-fill,
+      .dark #theme-endspace .es-series-progress-fill {
+        background: #FBFB45;
+      }
+
+      #theme-endspace .es-series-body {
+        position: relative;
+        border-top: 1px solid #e0e3e9;
+        max-height: 360px;
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: #c4c9d4 #f2f4f7;
+      }
+
+      html.dark #theme-endspace .es-series-body,
+      .dark #theme-endspace .es-series-body {
+        border-top-color: #2c2f37;
+        scrollbar-color: #3e424d #181a1e;
+      }
+
+      #theme-endspace .es-series-list {
+        list-style: none;
+        margin: 0;
+        padding: 6px 0;
+      }
+
+      #theme-endspace .es-series-item {
+        margin: 0;
+        padding: 0;
+      }
+
+      #theme-endspace .es-series-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 8px 16px;
+        border-left: 3px solid transparent;
+        font-size: 13.5px;
+        line-height: 1.45;
+        color: #3f3f46;
+        text-decoration: none;
+        transition: border-color 140ms ease, color 140ms ease;
+      }
+
+      html.dark #theme-endspace .es-series-row,
+      .dark #theme-endspace .es-series-row {
+        color: #c4c4cc;
+      }
+
+      #theme-endspace .es-series-link,
+      #theme-endspace .es-series-link:hover {
+        text-decoration: none !important;
+      }
+
+      #theme-endspace .es-series-link:hover {
+        background: #f4f5f8;
+        border-left-color: #18181b;
+        color: #09090b;
+      }
+
+      html.dark #theme-endspace .es-series-link:hover,
+      .dark #theme-endspace .es-series-link:hover {
+        background: rgba(251, 251, 69, 0.08);
+        border-left-color: #FBFB45;
+        color: #fafafa;
+      }
+
+      #theme-endspace .es-series-item.is-current .es-series-row {
+        background: rgba(251, 251, 69, 0.2);
+        border-left-color: #18181b;
+        color: #09090b;
+        font-weight: 700;
+      }
+
+      html.dark #theme-endspace .es-series-item.is-current .es-series-row,
+      .dark #theme-endspace .es-series-item.is-current .es-series-row {
+        background: rgba(251, 251, 69, 0.13);
+        border-left-color: #FBFB45;
+        color: #fafafa;
+        font-weight: 700;
+      }
+
+      #theme-endspace .es-series-num {
+        flex-shrink: 0;
+        min-width: 28px;
+        padding: 1px 5px;
+        text-align: center;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 700;
+        color: #71717a;
+        background: #eceef2;
+        border: 1px solid #d8dce3;
+      }
+
+      html.dark #theme-endspace .es-series-num,
+      .dark #theme-endspace .es-series-num {
+        color: #a6acb8;
+        background: #24272e;
+        border-color: #353944;
+      }
+
+      #theme-endspace .es-series-item.is-current .es-series-num {
+        background: #FBFB45;
+        border-color: #18181b;
+        color: #09090b;
+      }
+
+      html.dark #theme-endspace .es-series-item.is-current .es-series-num,
+      .dark #theme-endspace .es-series-item.is-current .es-series-num {
+        background: #FBFB45;
+        border-color: #FBFB45;
+        color: #09090b;
+      }
+
+      #theme-endspace .es-series-item-title {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      #theme-endspace .es-series-state,
+      #theme-endspace .es-series-chip {
+        flex-shrink: 0;
+        padding: 2px 6px;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        line-height: 1.2;
+      }
+
+      #theme-endspace .es-series-state {
+        background: #18181b;
+        color: #FBFB45;
+      }
+
+      html.dark #theme-endspace .es-series-state,
+      .dark #theme-endspace .es-series-state {
+        background: #FBFB45;
+        color: #09090b;
+      }
+
+      #theme-endspace .es-series-chip {
+        border: 1px solid #d4d4d8;
+        color: #71717a;
+        background: #ffffff;
+      }
+
+      html.dark #theme-endspace .es-series-chip,
+      .dark #theme-endspace .es-series-chip {
+        border-color: #3a3e48;
+        color: #a6acb8;
+        background: #22242a;
+      }
+
+      #theme-endspace .es-series-adj-badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 1px 6px;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        background: #eceef2;
+        border: 1px solid #d4d4d8;
+        color: #18181b;
+      }
+
+      html.dark #theme-endspace .es-series-adj-badge,
+      .dark #theme-endspace .es-series-adj-badge {
+        background: #24272e;
+        border-color: #383c46;
+        color: #FBFB45;
+      }
+
+      /* ============================================
+         Endspace Unified Notion Prose Typography
+         Clean, restrained Endfield architectural minimalism
+         ============================================ */
+
+      /* H1: Chapter Heading - clean bottom rule with short solid left anchor */
+      #theme-endspace #notion-article .notion-h1 {
+        margin-top: 2.1em;
+        margin-bottom: 0.75em;
+        padding-bottom: 0.42em;
+        border: 0;
+        background: linear-gradient(90deg, #18181b 0 36px, #e2e5eb 36px 100%) left bottom / 100% 2px no-repeat;
+        font-weight: 800;
+        letter-spacing: -0.015em;
+        color: #18181b;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-h1,
+      .dark #theme-endspace #notion-article .notion-h1 {
+        background: linear-gradient(90deg, #FBFB45 0 36px, #2e323c 36px 100%) left bottom / 100% 2px no-repeat;
+        color: #f0f2f5;
+      }
+
+      /* H2: Section Heading - pure typography + delicate hairline bottom rule */
+      #theme-endspace #notion-article .notion-h2 {
+        margin-top: 1.85em;
+        margin-bottom: 0.7em;
+        padding: 0 0 0.32em 0;
+        border: 0;
+        border-bottom: 1px solid #e6e8ee;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        color: #18181b;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-h2,
+      .dark #theme-endspace #notion-article .notion-h2 {
+        border-bottom-color: #292d36;
+        color: #eceef2;
+      }
+
+      /* H3: Sub-section Heading - clean unornamented hierarchy */
+      #theme-endspace #notion-article .notion-h3 {
+        margin-top: 1.45em;
+        margin-bottom: 0.5em;
+        padding: 0;
+        border: 0;
+        font-weight: 650;
+        color: #27272a;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-h3,
+      .dark #theme-endspace #notion-article .notion-h3 {
+        color: #dde0e7;
+      }
+
+      #theme-endspace #notion-article summary > .notion-h,
+      #theme-endspace #notion-article summary > .notion-h1,
+      #theme-endspace #notion-article summary > .notion-h2,
+      #theme-endspace #notion-article summary > .notion-h3 {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: none;
+      }
+
+      /* Callouts: Clean Flat Industrial Notice Card (semantic tint + crisp 2px top accent) */
+      #theme-endspace #notion-article .notion-callout {
+        --es-co-accent: #18181b;
+        --es-co-bg: #f6f7f9;
+        --es-co-border: #dde0e7;
+        position: relative;
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        width: 100%;
+        margin: 18px 0 !important;
+        padding: 15px 18px !important;
+        border-radius: 0 !important;
+        border: 1px solid var(--es-co-border) !important;
+        border-top: 2px solid var(--es-co-accent) !important;
+        background: var(--es-co-bg) !important;
+        color: #27272a !important;
+        box-shadow: none;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout,
+      .dark #theme-endspace #notion-article .notion-callout {
+        --es-co-accent: #FBFB45;
+        --es-co-bg: #202228;
+        --es-co-border: #2f333d;
+        color: #e6e8ee !important;
+      }
+
+      #theme-endspace #notion-article .notion-callout.notion-blue_background_co,
+      #theme-endspace #notion-article .notion-callout.notion-blue_background {
+        --es-co-accent: #0284c7;
+        --es-co-bg: #f2f7fc;
+        --es-co-border: #cfe2f3;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout.notion-blue_background_co,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-blue_background,
+      .dark #theme-endspace #notion-article .notion-callout.notion-blue_background_co,
+      .dark #theme-endspace #notion-article .notion-callout.notion-blue_background {
+        --es-co-accent: #38bdf8;
+        --es-co-bg: #18212a;
+        --es-co-border: #273c50;
+      }
+
+      #theme-endspace #notion-article .notion-callout.notion-yellow_background_co,
+      #theme-endspace #notion-article .notion-callout.notion-yellow_background {
+        --es-co-accent: #ca8a04;
+        --es-co-bg: #fcfbe9;
+        --es-co-border: #e8e0a8;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout.notion-yellow_background_co,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-yellow_background,
+      .dark #theme-endspace #notion-article .notion-callout.notion-yellow_background_co,
+      .dark #theme-endspace #notion-article .notion-callout.notion-yellow_background {
+        --es-co-accent: #FBFB45;
+        --es-co-bg: #232219;
+        --es-co-border: #423e21;
+      }
+
+      #theme-endspace #notion-article .notion-callout.notion-orange_background_co,
+      #theme-endspace #notion-article .notion-callout.notion-orange_background {
+        --es-co-accent: #ea580c;
+        --es-co-bg: #fff7ed;
+        --es-co-border: #fed7aa;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout.notion-orange_background_co,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-orange_background,
+      .dark #theme-endspace #notion-article .notion-callout.notion-orange_background_co,
+      .dark #theme-endspace #notion-article .notion-callout.notion-orange_background {
+        --es-co-accent: #fb923c;
+        --es-co-bg: #241d18;
+        --es-co-border: #4a3323;
+      }
+
+      #theme-endspace #notion-article .notion-callout.notion-red_background_co,
+      #theme-endspace #notion-article .notion-callout.notion-red_background,
+      #theme-endspace #notion-article .notion-callout.notion-pink_background_co,
+      #theme-endspace #notion-article .notion-callout.notion-pink_background {
+        --es-co-accent: #dc2626;
+        --es-co-bg: #fef2f2;
+        --es-co-border: #fecaca;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout.notion-red_background_co,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-red_background,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-pink_background_co,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-pink_background,
+      .dark #theme-endspace #notion-article .notion-callout.notion-red_background_co,
+      .dark #theme-endspace #notion-article .notion-callout.notion-red_background,
+      .dark #theme-endspace #notion-article .notion-callout.notion-pink_background_co,
+      .dark #theme-endspace #notion-article .notion-callout.notion-pink_background {
+        --es-co-accent: #f87171;
+        --es-co-bg: #24191c;
+        --es-co-border: #4c272f;
+      }
+
+      #theme-endspace #notion-article .notion-callout.notion-green_background_co,
+      #theme-endspace #notion-article .notion-callout.notion-green_background {
+        --es-co-accent: #16a34a;
+        --es-co-bg: #f0fdf4;
+        --es-co-border: #bbf7d0;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout.notion-green_background_co,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-green_background,
+      .dark #theme-endspace #notion-article .notion-callout.notion-green_background_co,
+      .dark #theme-endspace #notion-article .notion-callout.notion-green_background {
+        --es-co-accent: #4ade80;
+        --es-co-bg: #17221d;
+        --es-co-border: #264333;
+      }
+
+      #theme-endspace #notion-article .notion-callout.notion-purple_background_co,
+      #theme-endspace #notion-article .notion-callout.notion-purple_background {
+        --es-co-accent: #7c3aed;
+        --es-co-bg: #f7f4fe;
+        --es-co-border: #ddd6fe;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout.notion-purple_background_co,
+      html.dark #theme-endspace #notion-article .notion-callout.notion-purple_background,
+      .dark #theme-endspace #notion-article .notion-callout.notion-purple_background_co,
+      .dark #theme-endspace #notion-article .notion-callout.notion-purple_background {
+        --es-co-accent: #c084fc;
+        --es-co-bg: #1f1b29;
+        --es-co-border: #3a2e52;
+      }
+
+      #theme-endspace #notion-article .notion-callout .notion-page-icon-inline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        height: 22px;
+        margin-top: 3px;
+        margin-right: 0;
+        flex-shrink: 0;
+        font-size: 17px;
+        line-height: 1;
+      }
+
+      #theme-endspace #notion-article .notion-callout .notion-callout-text {
+        margin-left: 0 !important;
+        min-width: 0;
+        flex: 1;
+        font-size: 0.96em;
+        line-height: 1.75;
+        color: #27272a !important;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-callout .notion-callout-text,
+      html.dark #theme-endspace #notion-article .notion-callout .notion-text,
+      .dark #theme-endspace #notion-article .notion-callout .notion-callout-text,
+      .dark #theme-endspace #notion-article .notion-callout .notion-text {
+        color: #e6e8ee !important;
+      }
+
+      /* Quotes: Minimal Engineering Note (frameless + JetBrains Mono terminal chevron >) */
+      #theme-endspace #notion-article .notion-quote {
+        position: relative;
+        display: block;
+        width: 100%;
+        margin: 16px 0 !important;
+        padding: 4px 10px 4px 26px !important;
+        border-radius: 0 !important;
+        border: 0 !important;
+        background: transparent !important;
+        color: #52525b !important;
+        font-size: 0.95em !important;
+        line-height: 1.8;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+
+      #theme-endspace #notion-article .notion-quote::before {
+        content: '>';
+        position: absolute;
+        left: 4px;
+        top: 5px;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 1.7;
+        color: #71717a;
+        pointer-events: none;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-quote,
+      .dark #theme-endspace #notion-article .notion-quote {
+        border: 0 !important;
+        background: transparent !important;
+        color: #a8aebc !important;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-quote::before,
+      .dark #theme-endspace #notion-article .notion-quote::before {
+        color: rgba(251, 251, 69, 0.8);
+      }
+
+      /* Simple Tables */
+      #theme-endspace #notion-article table.notion-simple-table {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 20px 0 !important;
+        overflow-x: auto !important;
+        overflow-y: hidden;
+        white-space: normal !important;
+        border: 1px solid #d8dce3 !important;
+        border-top: 2px solid #18181b !important;
+        background: #ffffff;
+        scrollbar-width: thin;
+        scrollbar-color: #c4c9d4 #f0f2f5;
+      }
+
+      html.dark #theme-endspace #notion-article table.notion-simple-table,
+      .dark #theme-endspace #notion-article table.notion-simple-table {
+        border-color: #2f333c !important;
+        border-top-color: #FBFB45 !important;
+        background: #16181c;
+        scrollbar-color: #3e424d #181a1e;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table::-webkit-scrollbar {
+        height: 6px;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table::-webkit-scrollbar-track {
+        background: #f0f2f5;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table::-webkit-scrollbar-thumb {
+        background: #c4c9d4;
+      }
+
+      html.dark #theme-endspace #notion-article table.notion-simple-table::-webkit-scrollbar-track,
+      .dark #theme-endspace #notion-article table.notion-simple-table::-webkit-scrollbar-track {
+        background: #181a1e;
+      }
+
+      html.dark #theme-endspace #notion-article table.notion-simple-table::-webkit-scrollbar-thumb,
+      .dark #theme-endspace #notion-article table.notion-simple-table::-webkit-scrollbar-thumb {
+        background: #3e424d;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table > tbody {
+        display: table !important;
+        width: 100% !important;
+        table-layout: auto !important;
+        border-collapse: collapse !important;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table > tbody > tr {
+        display: table-row !important;
+        width: auto !important;
+        table-layout: auto !important;
+        transition: background-color 120ms ease;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table > tbody > tr:nth-child(even) {
+        background: #fafbfc;
+      }
+
+      html.dark #theme-endspace #notion-article table.notion-simple-table > tbody > tr:nth-child(even),
+      .dark #theme-endspace #notion-article table.notion-simple-table > tbody > tr:nth-child(even) {
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table > tbody > tr:hover {
+        background: rgba(251, 251, 69, 0.12);
+      }
+
+      html.dark #theme-endspace #notion-article table.notion-simple-table > tbody > tr:hover,
+      .dark #theme-endspace #notion-article table.notion-simple-table > tbody > tr:hover {
+        background: rgba(251, 251, 69, 0.06);
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table td {
+        display: table-cell !important;
+        min-width: 112px;
+        padding: 10px 14px !important;
+        border: 1px solid #e4e7ec !important;
+        font-size: 14px;
+        line-height: 1.65;
+        vertical-align: top;
+        white-space: normal !important;
+        overflow-wrap: break-word;
+        word-break: normal;
+        color: #27272a;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table .notion-inline-code {
+        white-space: nowrap;
+      }
+
+      html.dark #theme-endspace #notion-article table.notion-simple-table td,
+      .dark #theme-endspace #notion-article table.notion-simple-table td {
+        border-color: #292c34 !important;
+        color: #e4e6ec;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table .notion-simple-table-header-row td,
+      #theme-endspace #notion-article table.notion-simple-table .notion-simple-table-header-cell {
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(24, 24, 27, 0.025),
+            rgba(24, 24, 27, 0.025) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #eceef2 !important;
+        font-weight: 700;
+        color: #18181b;
+        border-bottom: 1.5px solid #cfd4dd !important;
+      }
+
+      html.dark #theme-endspace #notion-article table.notion-simple-table .notion-simple-table-header-row td,
+      html.dark #theme-endspace #notion-article table.notion-simple-table .notion-simple-table-header-cell,
+      .dark #theme-endspace #notion-article table.notion-simple-table .notion-simple-table-header-row td,
+      .dark #theme-endspace #notion-article table.notion-simple-table .notion-simple-table-header-cell {
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(255, 255, 255, 0.028),
+            rgba(255, 255, 255, 0.028) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #22242a !important;
+        color: #f0f2f5;
+        border-bottom-color: #363a45 !important;
+      }
+
+      #theme-endspace #notion-article table.notion-simple-table .notion-simple-table-cell {
+        padding: 0 !important;
+      }
+
+      /* Math Equations (KaTeX): Quiet, breathable centered paper bay */
+      #theme-endspace #notion-article .notion-equation-inline:hover {
+        background: transparent !important;
+      }
+
+      #theme-endspace #notion-article .notion-equation-inline {
+        padding: 0 2px;
+        font-size: 0.98em;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-equation-inline,
+      .dark #theme-endspace #notion-article .notion-equation-inline {
+        color: #f0f2f5;
+      }
+
+      #theme-endspace #notion-article .notion-equation-block {
+        display: block !important;
+        width: 100%;
+        max-width: 100%;
+        margin: 14px 0 !important;
+        padding: 14px 20px !important;
+        overflow-x: auto !important;
+        overflow-y: hidden;
+        text-align: center;
+        border-radius: 0 !important;
+        border: 1px solid #eceef2;
+        background: #f8f9fb !important;
+        color: #18181b;
+        scrollbar-width: thin;
+        scrollbar-color: #c4c9d4 #f0f2f5;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-equation-block,
+      .dark #theme-endspace #notion-article .notion-equation-block {
+        border-color: #262932;
+        background: rgba(255, 255, 255, 0.025) !important;
+        color: #f0f2f5;
+        scrollbar-color: #3e424d #181a1e;
+      }
+
+      #theme-endspace #notion-article .notion-equation-block:hover {
+        background: #f8f9fb !important;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-equation-block:hover,
+      .dark #theme-endspace #notion-article .notion-equation-block:hover {
+        background: rgba(255, 255, 255, 0.025) !important;
+      }
+
+      #theme-endspace #notion-article .notion-equation-block::-webkit-scrollbar {
+        height: 6px;
+      }
+
+      #theme-endspace #notion-article .notion-equation-block::-webkit-scrollbar-track {
+        background: #f0f2f5;
+      }
+
+      #theme-endspace #notion-article .notion-equation-block::-webkit-scrollbar-thumb {
+        background: #c4c9d4;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-equation-block::-webkit-scrollbar-track,
+      .dark #theme-endspace #notion-article .notion-equation-block::-webkit-scrollbar-track {
+        background: #181a1e;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-equation-block::-webkit-scrollbar-thumb,
+      .dark #theme-endspace #notion-article .notion-equation-block::-webkit-scrollbar-thumb {
+        background: #3e424d;
+      }
+
+      #theme-endspace #notion-article .notion-equation-block .katex-display {
+        margin: 0 !important;
+        overflow: visible;
+      }
+
+      /* Toggles */
+      #theme-endspace #notion-article .notion-toggle {
+        width: 100%;
+        margin: 12px 0;
+        padding: 0 !important;
+        border: 1px solid #e0e3e9;
+        background: #fafbfc;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-toggle,
+      .dark #theme-endspace #notion-article .notion-toggle {
+        border-color: #2e323b;
+        background: #1e2026;
+      }
+
+      #theme-endspace #notion-article .notion-toggle > summary {
+        padding: 10px 14px;
+        font-weight: 600;
+        cursor: pointer;
+        background: #f2f4f7;
+        color: #18181b;
+        list-style-position: inside;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-toggle > summary,
+      .dark #theme-endspace #notion-article .notion-toggle > summary {
+        background: #24272e;
+        color: #f0f2f5;
+      }
+
+      #theme-endspace #notion-article .notion-toggle[open] > summary {
+        border-bottom: 1px solid #e0e3e9;
+      }
+
+      html.dark #theme-endspace #notion-article .notion-toggle[open] > summary,
+      .dark #theme-endspace #notion-article .notion-toggle[open] > summary {
+        border-bottom-color: #2e323b;
+      }
+
+      #theme-endspace #notion-article .notion-toggle > div {
+        margin-left: 0 !important;
+        padding: 12px 16px;
+      }
+
+      /* Dividers: Minimal clean hairline */
+      #theme-endspace #notion-article .notion-hr {
+        width: 100%;
+        height: 1px;
+        margin: 28px 0;
+        border: 0 !important;
+        background: linear-gradient(90deg, transparent 0%, #dfe2e8 15%, #dfe2e8 85%, transparent 100%);
+      }
+
+      html.dark #theme-endspace #notion-article .notion-hr,
+      .dark #theme-endspace #notion-article .notion-hr {
+        background: linear-gradient(90deg, transparent 0%, #30343e 15%, #30343e 85%, transparent 100%);
+      }
+
+      @media (max-width: 767px) {
+        #theme-endspace .es-series-header {
+          min-height: 34px;
+          padding-right: 8px;
+        }
+
+        #theme-endspace .es-series-trigger {
+          min-height: 34px !important;
+          gap: 8px;
+        }
+
+        #theme-endspace .es-series-badge {
+          height: 34px;
+          padding: 0 16px 0 10px;
+          font-size: 11px;
+        }
+
+        #theme-endspace .es-series-title {
+          font-size: 12.5px;
+        }
+
+        #theme-endspace .es-series-meta {
+          font-size: 11px;
+        }
+
+        #theme-endspace .es-series-row {
+          padding: 8px 12px;
+          gap: 10px;
+          font-size: 13px;
+        }
+
+        #theme-endspace #notion-article .notion-callout {
+          padding: 12px 13px !important;
+          gap: 10px;
+        }
+
+        #theme-endspace #notion-article .notion-equation-block {
+          padding: 12px 14px !important;
+        }
+
+        #theme-endspace #notion-article table.notion-simple-table td {
+          padding: 8px 10px !important;
+          font-size: 13px;
         }
       }
     `}</style>

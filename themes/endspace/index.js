@@ -10,7 +10,7 @@ import { useGlobal } from '@/lib/global'
 import { isBrowser } from '@/lib/utils'
 import { Transition } from '@headlessui/react'
 import { useRouter } from 'next/router'
-import { useEffect, useRef } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import BlogListArchive from './components/BlogListArchive'
 import { BlogPostCard } from './components/BlogPostCard'
 import { BlogListPage } from './components/BlogListPage'
@@ -25,6 +25,8 @@ import TitleBar from './components/TitleBar'
 import LoadingCover from './components/LoadingCover'
 import MobileNav from './components/MobileNav'
 import ArticleAdjacent from './components/ArticleAdjacent'
+import ArticleSeries from './components/ArticleSeries'
+import { resolveArticleSeries } from './components/seriesData'
 import FloatingControls from './components/FloatingControls'
 import useViewportScale from './components/useViewportScale'
 import { buildArchiveFacets } from './components/archiveData'
@@ -183,8 +185,15 @@ const LayoutPostList = (props) => {
  * @returns
  */
 const LayoutSlug = (props) => {
-  const { post, lock, validPassword } = props
+  const { post, lock, validPassword, allNavPages } = props
   const router = useRouter()
+
+  const enableSeries = siteConfig('ENDSPACE_ARTICLE_SERIES', true, CONFIG)
+  const customSeriesTitles = siteConfig('ENDSPACE_SERIES_TITLES', {}, CONFIG)
+  const series = useMemo(() => {
+    if (!enableSeries) return null
+    return resolveArticleSeries(post, allNavPages, customSeriesTitles)
+  }, [enableSeries, post, allNavPages, customSeriesTitles])
   
   // Use configurable timeout from post.config.js (default 9 seconds)
   const waiting404 = siteConfig('POST_WAITING_TIME_FOR_404') * 1000
@@ -215,6 +224,9 @@ const LayoutSlug = (props) => {
             {/* Post Metadata Header */}
             <PostMeta post={post} />
 
+            {/* Slug-prefix Series Chapter Drawer */}
+            <ArticleSeries series={series} />
+
              {/* Article Content Frame */}
             <div id="article-wrapper" className="endspace-frame p-8 md:p-12 mb-12">
                {/* Content Watermark/Background decoration - 可在config.js中自定义 */}
@@ -234,8 +246,8 @@ const LayoutSlug = (props) => {
               )}
             </div>
 
-            {/* Previous / Next Article Navigation */}
-            <ArticleAdjacent prev={props.prev} next={props.next} />
+            {/* Previous / Next Article or Series Chapter Navigation */}
+            <ArticleAdjacent prev={props.prev} next={props.next} series={series} />
 
             <div id="comments">
               <Comment frontMatter={post} />
