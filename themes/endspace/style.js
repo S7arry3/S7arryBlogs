@@ -5,6 +5,7 @@
 
 export const Style = () => {
   return (
+    <>
     <style jsx global>{`
       /* ============================================
          CSS Custom Properties - Light Industrial Theme
@@ -874,5 +875,678 @@ export const Style = () => {
         color: #ffffff !important;
       }
     `}</style>
+    <style jsx global>{`
+      /* ============================================
+         Self-Hosted JetBrains Mono Font Faces
+         ============================================ */
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 400;
+        src: url('/fonts/jetbrains-mono-latin-400-normal.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 400;
+        src: url('/fonts/jetbrains-mono-latin-ext-400-normal.woff2') format('woff2');
+        unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: italic;
+        font-display: swap;
+        font-weight: 400;
+        src: url('/fonts/jetbrains-mono-latin-400-italic.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 500;
+        src: url('/fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 600;
+        src: url('/fonts/jetbrains-mono-latin-600-normal.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 700;
+        src: url('/fonts/jetbrains-mono-latin-700-normal.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 700;
+        src: url('/fonts/jetbrains-mono-latin-ext-700-normal.woff2') format('woff2');
+        unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+
+      /* ============================================
+         Inline Code - Endspace Industrial Tag
+         ============================================ */
+      #theme-endspace #notion-article .notion-inline-code {
+        font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+        font-size: 0.86em;
+        font-weight: 500;
+        color: #18181b;
+        background: #f4f4f5;
+        border: 1px solid #d4d4d8;
+        border-bottom: 2px solid #18181b;
+        border-radius: 2px;
+        padding: 0.12em 0.42em;
+        margin: 0 0.12em;
+        vertical-align: baseline;
+      }
+
+      .dark #theme-endspace #notion-article .notion-inline-code {
+        color: #f3f056;
+        background: #222228;
+        border: 1px solid #383842;
+        border-bottom: 2px solid rgba(251, 251, 69, 0.55);
+      }
+
+      /* ============================================
+         Code Blocks - Endfield Hazard Frame (Scheme C: Light Blueprint / Dark Console)
+         ============================================ */
+      #theme-endspace #notion-article pre.notion-code:not(.language-mermaid) {
+        background: #f6f7f9 !important;
+        color: #18181b !important;
+        border: 1px solid #dcdce1;
+        border-radius: 0 !important;
+        font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace !important;
+      }
+
+      .dark #theme-endspace #notion-article pre.notion-code:not(.language-mermaid) {
+        background: #101014 !important;
+        color: #e4e4e7 !important;
+        border-color: #2e2e38;
+      }
+
+      #theme-endspace #notion-article .es-code-frame {
+        position: relative;
+        width: 100%;
+        margin: 1.4rem 0;
+        border-radius: 0;
+        background: #f6f7f9;
+        border: 1px solid #dcdce1;
+        border-top: 2px solid #18181b;
+        box-shadow:
+          0 4px 14px rgba(0, 0, 0, 0.045),
+          3px 3px 0 rgba(24, 24, 27, 0.05);
+        transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame {
+        background: #101014;
+        border-color: #2e2e38;
+        border-top-color: #FBFB45;
+        box-shadow:
+          0 10px 28px rgba(0, 0, 0, 0.48),
+          4px 4px 0 rgba(251, 251, 69, 0.08);
+      }
+
+      #theme-endspace #notion-article .es-code-frame::before,
+      #theme-endspace #notion-article .es-code-frame::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 0;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 15;
+        transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #theme-endspace #notion-article .es-code-frame::before {
+        top: -2px;
+        left: -1px;
+        border-top: 2px solid #18181b;
+        border-left: 2px solid #18181b;
+      }
+
+      #theme-endspace #notion-article .es-code-frame::after {
+        bottom: -1px;
+        right: -1px;
+        border-bottom: 2px solid #18181b;
+        border-right: 2px solid #18181b;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame::before {
+        border-top-color: #FBFB45;
+        border-left-color: #FBFB45;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame::after {
+        border-bottom-color: #FBFB45;
+        border-right-color: #FBFB45;
+      }
+
+      #theme-endspace #notion-article .es-code-frame:hover::before,
+      #theme-endspace #notion-article .es-code-frame:hover::after {
+        width: 12px;
+        height: 12px;
+        opacity: 1;
+      }
+
+      #theme-endspace #notion-article .es-code-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        min-height: 38px;
+        padding: 0 12px 0 0;
+        user-select: none;
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(24, 24, 27, 0.028),
+            rgba(24, 24, 27, 0.028) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #eceef2;
+        border-bottom: 1px solid #dcdce1;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-header {
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(255, 255, 255, 0.024),
+            rgba(255, 255, 255, 0.024) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #1b1b22;
+        border-bottom-color: #2b2b35;
+      }
+
+      #theme-endspace #notion-article .es-code-frame.is-collapsed .es-code-header {
+        border-bottom-color: transparent;
+      }
+
+      #theme-endspace #notion-article .es-code-header-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+      }
+
+      #theme-endspace #notion-article .es-code-badge {
+        display: inline-flex;
+        align-items: center;
+        height: 38px;
+        padding: 0 22px 0 14px;
+        background: #FBFB45;
+        color: #09090b;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        line-height: 1;
+        white-space: nowrap;
+        clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+      }
+
+      #theme-endspace #notion-article .es-code-meta {
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.06em;
+        color: #64748b;
+        white-space: nowrap;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-meta {
+        color: #a1a1aa;
+      }
+
+      #theme-endspace #notion-article .es-code-actions {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-shrink: 0;
+      }
+
+      #theme-endspace #notion-article .es-code-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 24px;
+        min-height: 24px !important;
+        padding: 0 10px;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        line-height: 1;
+        border-radius: 1px;
+        background-color: #ffffff;
+        border: 1px solid #d4d4d8;
+        color: #3f3f46;
+        cursor: pointer;
+        transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+      }
+
+      #theme-endspace #notion-article .es-code-btn:hover {
+        background-color: #18181b;
+        border-color: #18181b;
+        color: #FBFB45;
+      }
+
+      #theme-endspace #notion-article .es-code-btn.is-copied {
+        background-color: #FBFB45;
+        border-color: #18181b;
+        color: #09090b;
+      }
+
+      html.dark #theme-endspace #notion-article .es-code-btn,
+      .dark #theme-endspace #notion-article .es-code-btn {
+        background-color: #27272f !important;
+        border-color: #3f3f4a !important;
+        color: #e4e4e7 !important;
+      }
+
+      html.dark #theme-endspace #notion-article .es-code-btn:hover,
+      .dark #theme-endspace #notion-article .es-code-btn:hover {
+        background-color: #FBFB45 !important;
+        border-color: #FBFB45 !important;
+        color: #09090b !important;
+      }
+
+      html.dark #theme-endspace #notion-article .es-code-btn.is-copied,
+      .dark #theme-endspace #notion-article .es-code-btn.is-copied {
+        background-color: #62F0F5 !important;
+        border-color: #62F0F5 !important;
+        color: #09090b !important;
+      }
+
+      #theme-endspace #notion-article .es-code-body {
+        overflow: hidden;
+        transition: max-height 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #theme-endspace #notion-article .es-code-frame .code-toolbar {
+        position: relative;
+        width: 100%;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+      }
+
+      #theme-endspace #notion-article .es-code-frame .code-toolbar > .toolbar {
+        display: none !important;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code {
+        display: block !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 15px 18px !important;
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        color: #18181b !important;
+        font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace !important;
+        font-size: 0.86rem !important;
+        line-height: 1.7 !important;
+        tab-size: 4 !important;
+        white-space: pre !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        text-shadow: none !important;
+        font-variant-ligatures: contextual;
+        font-feature-settings: "liga" 1, "calt" 1;
+        scrollbar-width: thin;
+        scrollbar-color: #a1a1aa transparent;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame pre.notion-code {
+        color: #e4e4e7 !important;
+        scrollbar-color: #3f3f46 transparent;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers {
+        padding-left: 3.9em !important;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code::-webkit-scrollbar {
+        height: 6px;
+        width: 6px;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code::-webkit-scrollbar-thumb {
+        background: rgba(24, 24, 27, 0.2);
+        border-radius: 0;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code::-webkit-scrollbar-thumb:hover {
+        background: #18181b;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame pre.notion-code::-webkit-scrollbar-thumb {
+        background: rgba(161, 161, 170, 0.28);
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame pre.notion-code::-webkit-scrollbar-thumb:hover {
+        background: #FBFB45;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code > code {
+        display: block !important;
+        position: relative;
+        width: max-content;
+        min-width: 100%;
+        padding: 0 18px 0 0 !important;
+        margin: 0 !important;
+        background: transparent !important;
+        color: #18181b !important;
+        font-family: inherit !important;
+        font-size: inherit !important;
+        line-height: inherit !important;
+        white-space: pre !important;
+        text-shadow: none !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame pre.notion-code > code {
+        color: #e4e4e7 !important;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code ::selection {
+        background: rgba(251, 251, 69, 0.55);
+        color: #09090b;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame pre.notion-code ::selection {
+        background: rgba(251, 251, 69, 0.26);
+        color: #ffffff;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers .line-numbers-rows {
+        position: absolute;
+        top: 0;
+        left: -3.9em;
+        width: 3.1em;
+        font-size: 100%;
+        line-height: 1.7;
+        letter-spacing: 0;
+        border-right: 1px solid #e0e2e7;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers .line-numbers-rows {
+        border-right-color: rgba(251, 251, 69, 0.16);
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers .line-numbers-rows > span {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        height: 1.7em;
+        line-height: 1.7em;
+        counter-increment: linenumber;
+      }
+
+      #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers .line-numbers-rows > span::before {
+        content: counter(linenumber);
+        display: block;
+        padding-right: 0.85em;
+        text-align: right;
+        color: #9ca3af;
+        font-size: 0.84em;
+        line-height: 1;
+      }
+
+      .dark #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers .line-numbers-rows > span::before {
+        color: #52525b;
+      }
+
+      #theme-endspace #notion-article .es-code-frame + .notion-asset-caption {
+        margin-top: -0.9rem;
+        margin-bottom: 1.25rem;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 0.78rem;
+        color: var(--endspace-text-muted);
+      }
+
+      /* ============================================
+         Light Mode Syntax Palette (Industrial Blueprint)
+         ============================================ */
+      #theme-endspace #notion-article .es-code-frame .token {
+        background: transparent !important;
+        text-shadow: none !important;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.comment,
+      #theme-endspace #notion-article .es-code-frame .token.prolog,
+      #theme-endspace #notion-article .es-code-frame .token.doctype,
+      #theme-endspace #notion-article .es-code-frame .token.cdata {
+        color: #71717a;
+        font-style: italic;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.punctuation,
+      #theme-endspace #notion-article .es-code-frame .token.double-colon {
+        color: #64748b;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.operator,
+      #theme-endspace #notion-article .es-code-frame .token.entity,
+      #theme-endspace #notion-article .es-code-frame .token.url {
+        color: #475569;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.property,
+      #theme-endspace #notion-article .es-code-frame .token.tag,
+      #theme-endspace #notion-article .es-code-frame .token.symbol {
+        color: #0284c7;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.boolean,
+      #theme-endspace #notion-article .es-code-frame .token.number,
+      #theme-endspace #notion-article .es-code-frame .token.constant {
+        color: #be123c;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.string,
+      #theme-endspace #notion-article .es-code-frame .token.char,
+      #theme-endspace #notion-article .es-code-frame .token.inserted,
+      #theme-endspace #notion-article .es-code-frame .token.attr-value {
+        color: #15803d;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.keyword,
+      #theme-endspace #notion-article .es-code-frame .token.atrule {
+        color: #0369a1;
+        font-weight: 600;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.function,
+      #theme-endspace #notion-article .es-code-frame .token.selector,
+      #theme-endspace #notion-article .es-code-frame .token.attr-name {
+        color: #0f766e;
+        font-weight: 600;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.class-name,
+      #theme-endspace #notion-article .es-code-frame .token.builtin,
+      #theme-endspace #notion-article .es-code-frame .token.namespace {
+        color: #6d28d9;
+        font-weight: 500;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.variable,
+      #theme-endspace #notion-article .es-code-frame .token.regex,
+      #theme-endspace #notion-article .es-code-frame .token.important {
+        color: #c2410c;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.deleted {
+        color: #dc2626;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.macro {
+        color: #18181b;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.directive,
+      #theme-endspace #notion-article .es-code-frame .token.directive-hash {
+        color: #b45309;
+        font-weight: 600;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.macro-name,
+      #theme-endspace #notion-article .es-code-frame .token.macro > .token.expression {
+        color: #9a3412;
+        font-weight: 600;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.macro .token.string {
+        color: #15803d;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.macro .token.comment {
+        color: #71717a;
+        font-style: italic;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.bold {
+        font-weight: 700;
+      }
+      #theme-endspace #notion-article .es-code-frame .token.italic {
+        font-style: italic;
+      }
+
+      /* ============================================
+         Dark Mode Syntax Palette (Endfield Cold-Synth)
+         ============================================ */
+      .dark #theme-endspace #notion-article .es-code-frame .token.comment,
+      .dark #theme-endspace #notion-article .es-code-frame .token.prolog,
+      .dark #theme-endspace #notion-article .es-code-frame .token.doctype,
+      .dark #theme-endspace #notion-article .es-code-frame .token.cdata {
+        color: #6b7280;
+        font-style: italic;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.punctuation,
+      .dark #theme-endspace #notion-article .es-code-frame .token.double-colon {
+        color: #8c8c9a;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.operator,
+      .dark #theme-endspace #notion-article .es-code-frame .token.entity,
+      .dark #theme-endspace #notion-article .es-code-frame .token.url {
+        color: #94a3b8;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.property,
+      .dark #theme-endspace #notion-article .es-code-frame .token.tag,
+      .dark #theme-endspace #notion-article .es-code-frame .token.symbol {
+        color: #93c5fd;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.boolean,
+      .dark #theme-endspace #notion-article .es-code-frame .token.number,
+      .dark #theme-endspace #notion-article .es-code-frame .token.constant {
+        color: #fda4af;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.string,
+      .dark #theme-endspace #notion-article .es-code-frame .token.char,
+      .dark #theme-endspace #notion-article .es-code-frame .token.inserted,
+      .dark #theme-endspace #notion-article .es-code-frame .token.attr-value {
+        color: #86efac;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.keyword,
+      .dark #theme-endspace #notion-article .es-code-frame .token.atrule {
+        color: #62f0f5;
+        font-weight: 500;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.function,
+      .dark #theme-endspace #notion-article .es-code-frame .token.selector,
+      .dark #theme-endspace #notion-article .es-code-frame .token.attr-name {
+        color: #f3f056;
+        font-weight: 500;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.class-name,
+      .dark #theme-endspace #notion-article .es-code-frame .token.builtin,
+      .dark #theme-endspace #notion-article .es-code-frame .token.namespace {
+        color: #c4b5fd;
+        font-weight: 500;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.variable,
+      .dark #theme-endspace #notion-article .es-code-frame .token.regex,
+      .dark #theme-endspace #notion-article .es-code-frame .token.important {
+        color: #fdba74;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.deleted {
+        color: #f87171;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.macro {
+        color: #e4e4e7;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.directive,
+      .dark #theme-endspace #notion-article .es-code-frame .token.directive-hash {
+        color: #f59e0b;
+        font-weight: 600;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.macro-name,
+      .dark #theme-endspace #notion-article .es-code-frame .token.macro > .token.expression {
+        color: #fbbf24;
+        font-weight: 500;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.macro .token.string {
+        color: #86efac;
+      }
+      .dark #theme-endspace #notion-article .es-code-frame .token.macro .token.comment {
+        color: #6b7280;
+        font-style: italic;
+      }
+
+      @media (max-width: 767px) {
+        #theme-endspace #notion-article .es-code-header {
+          min-height: 34px;
+          padding-right: 8px;
+        }
+
+        #theme-endspace #notion-article .es-code-badge {
+          height: 34px;
+          padding: 0 18px 0 11px;
+          font-size: 11px;
+        }
+
+        #theme-endspace #notion-article .es-code-meta {
+          font-size: 11px;
+        }
+
+        #theme-endspace #notion-article .es-code-btn {
+          height: 24px;
+          min-height: 24px !important;
+          padding: 0 8px;
+          font-size: 11px;
+        }
+
+        #theme-endspace #notion-article .es-code-frame pre.notion-code {
+          font-size: 0.8rem !important;
+          padding: 12px 14px !important;
+        }
+
+        #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers {
+          padding-left: 3.5em !important;
+        }
+
+        #theme-endspace #notion-article .es-code-frame pre.notion-code.line-numbers .line-numbers-rows {
+          left: -3.5em;
+          width: 2.75em;
+        }
+      }
+    `}</style>
+    </>
   )
 }

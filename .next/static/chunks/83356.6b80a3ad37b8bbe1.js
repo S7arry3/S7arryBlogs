@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[83356],{83356:function(c,a,e){e.r(a),e.d(a,{Style:function(){return d}});var n=e(2853),r=e(8805),u=e.n(r);let d=()=>(0,n.jsx)(u(),{id:"5d16a3a52ac1ccea",children:".dark body{background-color:black}"})}}]);

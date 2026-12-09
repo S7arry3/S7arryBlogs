@@ -1,1 +1,1 @@
-"use strict";exports.id=5e4,exports.ids=[5e4],exports.modules={5e4:(e,r,d)=>{d.r(r),d.d(r,{Style:()=>t});var o=d(20997),s=d(99816),a=d.n(s);let t=()=>o.jsx(a(),{id:"763a7ba965151bca",children:".dark body{background-color:black}"})}};
+"use strict";exports.id=5e4,exports.ids=[5e4],exports.modules={5e4:(e,d,r)=>{r.r(d),r.d(d,{Style:()=>l});var o=r(20997),s=r(99816),t=r.n(s);let l=()=>o.jsx(t(),{id:"1586ff460d23ebfe",children:".dark body{background-color:black}"})}};
