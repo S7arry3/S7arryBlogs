@@ -1,5 +1,8 @@
 import { siteConfig } from '@/lib/config'
 import { compressImage, mapImgUrl } from '@/lib/db/notion/mapImage'
+import ImageCompare, {
+  prepareImageCompareRecordMap
+} from '@/components/ImageCompare'
 import NotionLink from '@/components/NotionLink'
 import { isBrowser, loadExternalResource } from '@/lib/utils'
 import mediumZoom from '@fisch0920/medium-zoom'
@@ -16,6 +19,10 @@ import { NotionRenderer } from 'react-notion-x'
  */
 const NotionPage = ({ post, className }) => {
   const articleBookmarks = post?.articleBookmarks
+  const preparedBlockMap = useMemo(
+    () => prepareImageCompareRecordMap(post?.blockMap, mapImgUrl),
+    [post?.blockMap]
+  )
   const Link = useMemo(() => {
     if (!articleBookmarks) return NotionLink
 
@@ -141,11 +148,11 @@ const NotionPage = ({ post, className }) => {
       id='notion-article'
       className={`mx-auto overflow-hidden ${className || ''}`}>
       <NotionRenderer
-        recordMap={post?.blockMap}
+        recordMap={preparedBlockMap}
         mapPageUrl={mapPageUrl}
         mapImageUrl={mapImgUrl}
         components={{
-          Code,
+          Code: CodeOrCompare,
           Collection,
           Equation,
           Link,
@@ -263,6 +270,15 @@ const Code = dynamic(
     }),
   { ssr: false }
 )
+
+// 将预处理出的前后图片对比合成块分发给 ImageCompare，其余正常渲染代码块
+const CodeOrCompare = props => {
+  const compareProps = props?.block?.format?.__imageCompare
+  if (compareProps) {
+    return <ImageCompare {...compareProps} />
+  }
+  return <Code {...props} />
+}
 
 // 公式
 const Equation = dynamic(

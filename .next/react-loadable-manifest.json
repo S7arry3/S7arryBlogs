@@ -356,7 +356,7 @@
   "themes\\claude\\index.js -> ./components/BlogListPage": {
     "id": 13638,
     "files": [
-      "static/chunks/5322.e8ec6847afc239f5.js"
+      "static/chunks/5322.360e2d4fc309ff23.js"
     ]
   },
   "themes\\claude\\index.js -> ./components/Footer": {
@@ -409,11 +409,11 @@
     ]
   },
   "themes\\commerce\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\commerce\\components\\SideRight.js -> ./HexoRecentComments": {
@@ -433,11 +433,11 @@
     ]
   },
   "themes\\example\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\example\\components\\SideBar.js -> ./RecentCommentListForExample": {
@@ -450,11 +450,11 @@
     ]
   },
   "themes\\fukasawa\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\fukasawa\\index.js -> @/components/Live2D": {
@@ -464,11 +464,11 @@
     ]
   },
   "themes\\fuwari\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\fuwari\\index.js -> @/components/AlgoliaSearchModal": {
@@ -497,11 +497,11 @@
     ]
   },
   "themes\\game\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\game\\components\\SideBar.js -> ./ExampleRecentComments": {
@@ -514,11 +514,11 @@
     ]
   },
   "themes\\gitbook\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\gitbook\\index.js -> @/components/AlgoliaSearchModal": {
@@ -535,11 +535,11 @@
     ]
   },
   "themes\\heo\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\heo\\components\\SearchButton.js -> @/components/AlgoliaSearchModal": {
@@ -558,11 +558,11 @@
     ]
   },
   "themes\\hexo\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\hexo\\components\\SideRight.js -> ./HexoRecentComments": {
@@ -589,19 +589,19 @@
     ]
   },
   "themes\\magzine\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\matery\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\matery\\index.js -> @/components/AlgoliaSearchModal": {
@@ -612,19 +612,19 @@
     ]
   },
   "themes\\medium\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\movie\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\movie\\components\\SideBar.js -> ./ExampleRecentComments": {
@@ -637,11 +637,11 @@
     ]
   },
   "themes\\nav\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\nav\\index.js -> @/components/WWAds": {
@@ -651,11 +651,11 @@
     ]
   },
   "themes\\next\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\next\\components\\SideAreaRight.js -> ./NextRecentComments": {
@@ -675,11 +675,11 @@
     ]
   },
   "themes\\nobelium\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\nobelium\\components\\SideBar.js -> ./ExampleRecentComments": {
@@ -699,11 +699,11 @@
     ]
   },
   "themes\\photo\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\photo\\components\\SideBar.js -> ./ExampleRecentComments": {
@@ -716,11 +716,11 @@
     ]
   },
   "themes\\plog\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\plog\\components\\SideBar.js -> ./ExampleRecentComments": {
@@ -733,19 +733,19 @@
     ]
   },
   "themes\\proxio\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\simple\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\simple\\index.js -> ./components/ArticleAround": {
@@ -775,14 +775,14 @@
   "themes\\simple\\index.js -> ./components/BlogListPage": {
     "id": 56282,
     "files": [
-      "static/chunks/11525.6549a66ad77b2809.js",
+      "static/chunks/11525.bcc2db8980feb5a3.js",
       "static/chunks/56282.b3267fe1c8bec078.js"
     ]
   },
   "themes\\simple\\index.js -> ./components/BlogListScroll": {
     "id": 88099,
     "files": [
-      "static/chunks/11525.6549a66ad77b2809.js",
+      "static/chunks/11525.bcc2db8980feb5a3.js",
       "static/chunks/88099.336de0cf2aae00dd.js"
     ]
   },
@@ -807,7 +807,7 @@
   "themes\\simple\\index.js -> ./components/NavBar": {
     "id": 52237,
     "files": [
-      "static/chunks/57378.564edbf08b324416.js"
+      "static/chunks/52237.cdb4464cdc35e556.js"
     ]
   },
   "themes\\simple\\index.js -> ./components/RecommendPosts": {
@@ -825,7 +825,7 @@
   "themes\\simple\\index.js -> ./components/SideBar": {
     "id": 45708,
     "files": [
-      "static/chunks/45708.0c5dae7e1ed16cc3.js"
+      "static/chunks/45708.3d0e0dfce3733aaa.js"
     ]
   },
   "themes\\simple\\index.js -> ./components/TopBar": {
@@ -860,11 +860,11 @@
     ]
   },
   "themes\\thoughtlite\\components\\Announcement.js -> @/components/NotionPage": {
-    "id": 53873,
+    "id": 8157,
     "files": [
       "static/css/f57776995b2c3b40.css",
       "static/chunks/98109.48da06018fbbd9fe.js",
-      "static/chunks/53873.22242ad56f8f89e8.js"
+      "static/chunks/8157.7c811330d85ba6a5.js"
     ]
   },
   "themes\\thoughtlite\\components\\SideBar.js -> ./RecentCommentListForExample": {
@@ -909,7 +909,7 @@
   "themes\\typography\\index.js -> ./components/BlogListPage": {
     "id": 34347,
     "files": [
-      "static/chunks/868.51c89a35b6de42a6.js"
+      "static/chunks/868.a9347c19d020db2f.js"
     ]
   },
   "themes\\typography\\index.js -> ./components/Footer": {

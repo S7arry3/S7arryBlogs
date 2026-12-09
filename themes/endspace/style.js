@@ -1546,6 +1546,404 @@ export const Style = () => {
           width: 2.75em;
         }
       }
+
+      /* ============================================
+         Image Before / After Compare (Endspace HUD)
+         ============================================ */
+      #theme-endspace #notion-article .es-compare-frame {
+        position: relative;
+        width: 100%;
+        margin: 1.5rem 0;
+        border-radius: 0;
+        background: #f6f7f9;
+        border: 1px solid #dcdce1;
+        border-top: 2px solid #18181b;
+        box-shadow:
+          0 4px 14px rgba(0, 0, 0, 0.045),
+          3px 3px 0 rgba(24, 24, 27, 0.05);
+        transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-frame,
+      .dark #theme-endspace #notion-article .es-compare-frame {
+        background: #101014;
+        border-color: #2e2e38;
+        border-top-color: #FBFB45;
+        box-shadow:
+          0 10px 28px rgba(0, 0, 0, 0.48),
+          4px 4px 0 rgba(251, 251, 69, 0.08);
+      }
+
+      #theme-endspace #notion-article .es-compare-frame::before,
+      #theme-endspace #notion-article .es-compare-frame::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 0;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 15;
+        transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #theme-endspace #notion-article .es-compare-frame::before {
+        top: -2px;
+        left: -1px;
+        border-top: 2px solid #18181b;
+        border-left: 2px solid #18181b;
+      }
+
+      #theme-endspace #notion-article .es-compare-frame::after {
+        bottom: -1px;
+        right: -1px;
+        border-bottom: 2px solid #18181b;
+        border-right: 2px solid #18181b;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-frame::before,
+      .dark #theme-endspace #notion-article .es-compare-frame::before {
+        border-top-color: #FBFB45;
+        border-left-color: #FBFB45;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-frame::after,
+      .dark #theme-endspace #notion-article .es-compare-frame::after {
+        border-bottom-color: #FBFB45;
+        border-right-color: #FBFB45;
+      }
+
+      #theme-endspace #notion-article .es-compare-frame:hover::before,
+      #theme-endspace #notion-article .es-compare-frame:hover::after,
+      #theme-endspace #notion-article .es-compare-frame.is-dragging::before,
+      #theme-endspace #notion-article .es-compare-frame.is-dragging::after {
+        width: 12px;
+        height: 12px;
+        opacity: 1;
+      }
+
+      #theme-endspace #notion-article .es-compare-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        min-height: 38px;
+        padding: 0 12px 0 0;
+        user-select: none;
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(24, 24, 27, 0.028),
+            rgba(24, 24, 27, 0.028) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #eceef2;
+        border-bottom: 1px solid #dcdce1;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-header,
+      .dark #theme-endspace #notion-article .es-compare-header {
+        background:
+          repeating-linear-gradient(
+            -45deg,
+            rgba(255, 255, 255, 0.024),
+            rgba(255, 255, 255, 0.024) 6px,
+            transparent 6px,
+            transparent 12px
+          ),
+          #1b1b22;
+        border-bottom-color: #2b2b35;
+      }
+
+      #theme-endspace #notion-article .es-compare-header-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+        flex: 1;
+      }
+
+      #theme-endspace #notion-article .es-compare-badge {
+        display: inline-flex;
+        align-items: center;
+        height: 38px;
+        padding: 0 22px 0 14px;
+        background: #FBFB45;
+        color: #09090b;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        line-height: 1;
+        white-space: nowrap;
+        flex-shrink: 0;
+        clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+      }
+
+      #theme-endspace #notion-article .es-compare-meta {
+        font-family: 'JetBrains Mono', 'Noto Sans SC', 'PingFang SC', sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: #52525b;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        min-width: 0;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-meta,
+      .dark #theme-endspace #notion-article .es-compare-meta {
+        color: #a1a1aa;
+      }
+
+      #theme-endspace #notion-article .es-compare-sep {
+        margin: 0 4px;
+        opacity: 0.5;
+      }
+
+      #theme-endspace #notion-article .es-compare-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      #theme-endspace #notion-article .es-compare-readout {
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 12px;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        min-width: 3.1em;
+        text-align: right;
+        color: #18181b;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-readout,
+      .dark #theme-endspace #notion-article .es-compare-readout {
+        color: #FBFB45;
+      }
+
+      #theme-endspace #notion-article .es-compare-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 24px;
+        min-height: 24px !important;
+        padding: 0 10px;
+        font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        line-height: 1;
+        border-radius: 1px;
+        background-color: #ffffff;
+        border: 1px solid #d4d4d8;
+        color: #3f3f46;
+        cursor: pointer;
+        transition: opacity 140ms ease;
+      }
+
+      #theme-endspace #notion-article .es-compare-btn:disabled {
+        opacity: 0.42;
+        cursor: default;
+      }
+
+      #theme-endspace #notion-article .es-compare-btn:not(:disabled):hover {
+        background-color: #18181b;
+        border-color: #18181b;
+        color: #FBFB45;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-btn,
+      .dark #theme-endspace #notion-article .es-compare-btn {
+        background-color: #27272f !important;
+        border-color: #3f3f4a !important;
+        color: #e4e4e7 !important;
+      }
+
+      html.dark #theme-endspace #notion-article .es-compare-btn:not(:disabled):hover,
+      .dark #theme-endspace #notion-article .es-compare-btn:not(:disabled):hover {
+        background-color: #FBFB45 !important;
+        border-color: #FBFB45 !important;
+        color: #09090b !important;
+      }
+
+      #theme-endspace #notion-article .es-compare-stage {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        user-select: none;
+        -webkit-user-select: none;
+        touch-action: pan-y;
+        cursor: ew-resize;
+        line-height: 0;
+        background: #141418;
+      }
+
+      #theme-endspace #notion-article .es-compare-img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 !important;
+        pointer-events: none;
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+
+      #theme-endspace #notion-article .es-compare-img-after {
+        height: auto;
+      }
+
+      #theme-endspace #notion-article .es-compare-overlay {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        will-change: clip-path;
+      }
+
+      #theme-endspace #notion-article .es-compare-img-before {
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      #theme-endspace #notion-article .es-compare-tag {
+        position: absolute;
+        top: 12px;
+        z-index: 6;
+        pointer-events: none;
+        max-width: 42%;
+        padding: 5px 10px;
+        font-family: 'JetBrains Mono', 'Noto Sans SC', 'PingFang SC', sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        line-height: 1.25;
+        color: #fafafa;
+        background: rgba(16, 16, 20, 0.78);
+        -webkit-backdrop-filter: blur(6px);
+        backdrop-filter: blur(6px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        transition: opacity 160ms ease;
+      }
+
+      #theme-endspace #notion-article .es-compare-tag-left {
+        left: 12px;
+        border-left: 3px solid #FBFB45;
+      }
+
+      #theme-endspace #notion-article .es-compare-tag-right {
+        right: 12px;
+        border-right: 3px solid #62F0F5;
+      }
+
+      #theme-endspace #notion-article .es-compare-tag.is-hidden {
+        opacity: 0;
+      }
+
+      #theme-endspace #notion-article .es-compare-divider {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 0;
+        z-index: 10;
+        transform: translateX(-50%);
+        outline: none;
+        cursor: ew-resize;
+      }
+
+      #theme-endspace #notion-article .es-compare-line {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: -1px;
+        width: 2px;
+        background: #FBFB45;
+        box-shadow:
+          0 0 0 1px rgba(9, 9, 11, 0.55),
+          0 0 12px rgba(251, 251, 69, 0.35);
+        pointer-events: none;
+      }
+
+      #theme-endspace #notion-article .es-compare-handle {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 38px;
+        height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(16, 16, 20, 0.92);
+        color: #FBFB45;
+        border: 2px solid #FBFB45;
+        box-shadow:
+          0 4px 16px rgba(0, 0, 0, 0.45),
+          0 0 0 1px rgba(9, 9, 11, 0.65);
+        clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px);
+        transition: background-color 140ms ease, color 140ms ease, transform 140ms ease;
+      }
+
+      #theme-endspace #notion-article .es-compare-stage:hover .es-compare-handle,
+      #theme-endspace #notion-article .es-compare-frame.is-dragging .es-compare-handle,
+      #theme-endspace #notion-article .es-compare-divider:focus-visible .es-compare-handle {
+        background: #FBFB45;
+        color: #09090b;
+        transform: translate(-50%, -50%) scale(1.06);
+      }
+
+      @media (max-width: 767px) {
+        #theme-endspace #notion-article .es-compare-header {
+          min-height: 34px;
+          padding-right: 8px;
+        }
+
+        #theme-endspace #notion-article .es-compare-badge {
+          height: 34px;
+          padding: 0 18px 0 11px;
+          font-size: 11px;
+        }
+
+        #theme-endspace #notion-article .es-compare-meta,
+        #theme-endspace #notion-article .es-compare-readout {
+          font-size: 11px;
+        }
+
+        #theme-endspace #notion-article .es-compare-btn {
+          height: 24px;
+          min-height: 24px !important;
+          padding: 0 8px;
+          font-size: 11px;
+        }
+
+        #theme-endspace #notion-article .es-compare-tag {
+          top: 8px;
+          padding: 4px 8px;
+          font-size: 11px;
+        }
+
+        #theme-endspace #notion-article .es-compare-tag-left {
+          left: 8px;
+        }
+
+        #theme-endspace #notion-article .es-compare-tag-right {
+          right: 8px;
+        }
+
+        #theme-endspace #notion-article .es-compare-handle {
+          width: 32px;
+          height: 32px;
+        }
+      }
     `}</style>
     </>
   )
